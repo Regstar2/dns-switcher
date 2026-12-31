@@ -4,6 +4,14 @@
 
 No unreleased user-facing changes.
 
+## [1.6.0] - 2026-12-31
+
+### Changed
+
+- Light and dark themes use the Regstar palette with teal primary actions.
+- The app bundles Inter and uses larger profile and status labels.
+- Long profile names truncate before the DNS mode badge. Hover to read the full name.
+
 ## [1.5.0] - 2026-08-19
 
 ### Added

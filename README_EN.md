@@ -6,14 +6,14 @@ Fast DNS profile switching on Windows through the desktop app, system tray, or C
 
 [Русский](README.md) · **English**
 
-[![Version](https://img.shields.io/badge/version-v1.5.0-4C8BF5?style=for-the-badge)](https://github.com/Regstar2/dns-switcher/releases/tag/v1.5.0)
+[![Version](https://img.shields.io/badge/version-v1.6.0-4C8BF5?style=for-the-badge)](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#requirements)
 [![CI](https://github.com/Regstar2/dns-switcher/actions/workflows/ci.yml/badge.svg)](https://github.com/Regstar2/dns-switcher/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F?style=for-the-badge)](LICENSE.md)
 
 [🌐 Project website](https://regstar2.github.io/projects/dns-switcher/) · [Русская версия](https://regstar2.github.io/projects/dns-switcher/ru/)
 
-[Download](https://github.com/Regstar2/dns-switcher/releases/tag/v1.5.0) · [Quick start](#quick-start) · [Documentation](#documentation) · [Changelog](CHANGELOG.md)
+[Download](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0) · [Quick start](#quick-start) · [Documentation](#documentation) · [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -23,7 +23,7 @@ DnsSwitcher is a Windows x64 application for saving and applying DNS profiles, D
 
 ## Project status
 
-The current stable version is **v1.5.0**. Core UI, Tray, CLI, Agent, DNS Health, Split DNS, installer/portable, and update scenarios completed final Windows validation.
+The current stable version is **v1.6.0**.
 
 ## Features
 
@@ -57,13 +57,13 @@ Additional captures are available in [`docs/assets/screenshots/`](docs/assets/sc
 
 ## Quick start
 
-1. Download `DnsSwitcher-1.5.0-win-x64-setup.exe` from [GitHub Release v1.5.0](https://github.com/Regstar2/dns-switcher/releases/tag/v1.5.0).
+1. Download `DnsSwitcher-1.6.0-win-x64-setup.exe` from [GitHub Release v1.6.0](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0).
 2. Install DnsSwitcher.
 3. Create or import a DNS profile.
 4. Select a network adapter and apply the profile.
 5. Use **Restore automatic DNS** when the static configuration is no longer needed.
 
-A portable package is available as `DnsSwitcher-1.5.0-win-x64.zip`.
+A portable package is available as `DnsSwitcher-1.6.0-win-x64.zip`.
 
 ## Requirements
 
@@ -78,8 +78,8 @@ The installer and portable package are self-contained and do not require a separ
 The stable release contains:
 
 ```text
-DnsSwitcher-1.5.0-win-x64-setup.exe
-DnsSwitcher-1.5.0-win-x64.zip
+DnsSwitcher-1.6.0-win-x64-setup.exe
+DnsSwitcher-1.6.0-win-x64.zip
 SHA256SUMS.txt
 ```
 
@@ -167,7 +167,7 @@ dotnet test DnsSwitcher.sln -c Release --no-build
 Installer:
 
 ```powershell
-.\installer\build-installer.ps1 -Version 1.5.0 -Runtime win-x64
+.\installer\build-installer.ps1 -Version 1.6.0 -Runtime win-x64
 ```
 
 The SDK is pinned in [`global.json`](global.json).
@@ -182,7 +182,7 @@ Plans and evidence: [`docs/testing/`](docs/testing/).
 
 - [Documentation index](docs/README.md)
 - [Architecture](docs/architecture/architecture.md)
-- [v1.5.0 release notes](docs/releases/v1.5.0_EN.md)
+- [v1.6.0 release notes](docs/releases/v1.6.0_EN.md)
 - [DNS Health Failover](DNS_HEALTH_FAILOVER.md)
 - [Split DNS](SPLIT_DNS.md)
 - [Installer](INSTALLER_RELEASE.md)

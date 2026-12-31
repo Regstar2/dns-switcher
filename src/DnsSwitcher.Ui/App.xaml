@@ -5,7 +5,7 @@
   <Application.Resources>
     <Style TargetType="{x:Type Control}">
       <Setter Property="Foreground" Value="{DynamicResource PrimaryTextBrush}" />
-      <Setter Property="FontSize" Value="13" />
+      <Setter Property="FontSize" Value="14" />
     </Style>
     <Style TargetType="{x:Type Window}">
       <Setter Property="Background" Value="{DynamicResource WindowBackgroundBrush}" />
@@ -38,7 +38,7 @@
                       Background="{TemplateBinding Background}"
                       BorderBrush="{TemplateBinding BorderBrush}"
                       BorderThickness="{TemplateBinding BorderThickness}"
-                      CornerRadius="5"
+                      CornerRadius="8"
                       SnapsToDevicePixels="True">
                 <ContentPresenter Margin="{TemplateBinding Padding}"
                                   HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
@@ -56,7 +56,7 @@
               <Trigger Property="IsKeyboardFocused" Value="True">
                 <Setter TargetName="FocusBorder"
                         Property="BorderBrush"
-                        Value="{DynamicResource SelectionBrush}" />
+                        Value="{DynamicResource PrimaryActionBrush}" />
               </Trigger>
             </ControlTemplate.Triggers>
           </ControlTemplate>
@@ -224,7 +224,7 @@
                 <Setter TargetName="ContentSite" Property="Visibility" Value="Hidden" />
               </Trigger>
               <Trigger Property="IsKeyboardFocusWithin" Value="True">
-                <Setter TargetName="OuterBorder" Property="BorderBrush" Value="{DynamicResource SelectionBrush}" />
+                <Setter TargetName="OuterBorder" Property="BorderBrush" Value="{DynamicResource PrimaryActionBrush}" />
               </Trigger>
               <Trigger Property="IsMouseOver" Value="True">
                 <Setter TargetName="OuterBorder" Property="BorderBrush" Value="{DynamicResource HoverBrush}" />
