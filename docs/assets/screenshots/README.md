@@ -1,18 +1,5 @@
-# Final UI screenshots
+# Скриншоты DnsSwitcher
 
-`v1.5.0` использует реальные screenshots запущенного Windows-приложения. Синтетические изображения, Figma mockups и снимки старой версии сюда не добавляются.
+[Версия 1.6.0](v1.6.0/) — шесть снимков окон portable-сборки Windows x64 с русским интерфейсом. На главном экране выбран профиль Cloudflare, адаптер Ethernet использует автоматический DNS.
 
-Текущий набор:
-
-```text
-main.png
-tray.png
-settings.png
-settings-tray.png
-settings-updates.png
-dns-health.png
-split-dns.png
-agent-manager.png
-```
-
-Перед commit проверить отсутствие private DNS/IP, username, machine name, внутренних доменов и других локальных данных. Эти файлы закрывают screenshots gate, но не заменяют Windows smoke, installer, upgrade или uninstall validation.
+Файлы PNG в корне этого каталога относятся к версии 1.5.0.

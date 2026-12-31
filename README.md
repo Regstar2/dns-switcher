@@ -6,54 +6,43 @@
 
 **Русский** · [English](README_EN.md)
 
-[![Version](https://img.shields.io/badge/version-v1.6.0-4C8BF5?style=for-the-badge)](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0)
+[![Version](https://img.shields.io/badge/version-v1.6.0-247E78?style=for-the-badge)](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#требования)
 [![CI](https://github.com/Regstar2/dns-switcher/actions/workflows/ci.yml/badge.svg)](https://github.com/Regstar2/dns-switcher/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F?style=for-the-badge)](LICENSE.md)
 
 [🌐 Страница проекта](https://regstar2.github.io/projects/dns-switcher/ru/) · [English website](https://regstar2.github.io/projects/dns-switcher/)
 
-[Скачать](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0) · [Быстрый старт](#быстрый-старт) · [Документация](#документация) · [История изменений](CHANGELOG.md)
+[Скачать](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0) · [Скриншоты](#скриншоты) · [Быстрый старт](#быстрый-старт) · [Документация](#документация) · [История изменений](CHANGELOG.md)
 
 </div>
 
-## О проекте
+![Главное окно в тёмной теме. Текущий DNS и выбранный профиль Cloudflare](docs/assets/screenshots/v1.6.0/main-dark.png)
 
-DnsSwitcher — Windows x64-приложение для сохранения и применения DNS-профилей, диагностики DNS/сайтов, DNS Health Failover и Split DNS через Windows NRPT. Привилегированные операции могут выполняться через Windows Agent по Named Pipes.
-
-## Статус проекта
-
-Текущая стабильная версия — **v1.6.0**.
+В левой части окна выберите профиль, а справа сравните его с текущими DNS-серверами адаптера. Выбор профиля не меняет настройки сети. Для переключения нажмите **Применить профиль**, для возврата к DHCP — **Вернуть авто DNS**.
 
 ## Возможности
 
-- DNS-профили с быстрым применением и возвратом к автоматическому DNS;
-- WPF UI, настраиваемое меню системного трея и CLI;
-- создание, редактирование, импорт и экспорт профилей;
-- DNS-, site- и benchmark-диагностика;
-- DNS Health Failover с thresholds, cooldown и fallback-профилями;
-- Split DNS через Windows NRPT;
-- Windows Agent для привилегированных операций;
-- русский и английский интерфейс, темы System / Light / Dark;
-- отдельные разделы **О приложении** и **Помощь**;
-- ручная и отключаемая автоматическая проверка обновлений;
-- проверка SHA-256 перед запуском скачанного installer.
+- Создавайте профили IPv4 и IPv6, импортируйте и экспортируйте их.
+- Переключайте DNS в главном окне, из системного трея или через CLI.
+- Проверяйте доступность сайтов и сравнивайте время ответа DNS-серверов.
+- В **DNS Health Failover** задайте тестовые домены, порог ошибок и порядок резервных профилей.
+- В **Split DNS** укажите, какие домены нужно разрешать через отдельные серверы. Правила применяются через Windows NRPT.
 
 ## Скриншоты
 
-| Главное окно | Системный трей |
-|---|---|
-| ![Главное окно DnsSwitcher](docs/assets/screenshots/main.png) | ![Меню системного трея](docs/assets/screenshots/tray.png) |
+В версии **1.6.0** обе темы используют шрифт Inter и палитру Regstar. В настройках можно выбрать светлую или тёмную тему либо использовать тему Windows.
 
-| Настройки | Настройки трея |
-|---|---|
-| ![Настройки DnsSwitcher](docs/assets/screenshots/settings.png) | ![Настройки системного трея](docs/assets/screenshots/settings-tray.png) |
+![Главное окно в светлой теме](docs/assets/screenshots/v1.6.0/main-light.png)
 
-| DNS Health | Split DNS |
+| Редактор профиля | Настройки приложения |
 |---|---|
-| ![DNS Health Failover](docs/assets/screenshots/dns-health.png) | ![Split DNS](docs/assets/screenshots/split-dns.png) |
+| ![Адреса IPv4 и IPv6 профиля Cloudflare](docs/assets/screenshots/v1.6.0/editor-light.png) | ![Язык, тема и поведение приложения](docs/assets/screenshots/v1.6.0/settings-dark.png) |
 
-Дополнительные снимки находятся в [`docs/assets/screenshots/`](docs/assets/screenshots/).
+| DNS Health Failover | Split DNS |
+|---|---|
+| ![Проверки DNS и резервные профили](docs/assets/screenshots/v1.6.0/health-dark.png) | ![Редактор правил для доменов](docs/assets/screenshots/v1.6.0/split-dark.png) |
+
 
 ## Быстрый старт
 
@@ -61,7 +50,7 @@ DnsSwitcher — Windows x64-приложение для сохранения и 
 2. Установите приложение.
 3. Создайте или импортируйте DNS-профиль.
 4. Выберите сетевой адаптер и примените профиль.
-5. Используйте **Вернуть автоматический DNS**, когда статическая настройка больше не нужна.
+5. Используйте **Вернуть авто DNS**, когда статическая настройка больше не нужна.
 
 Portable-вариант доступен как `DnsSwitcher-1.6.0-win-x64.zip`.
 
@@ -71,11 +60,11 @@ Portable-вариант доступен как `DnsSwitcher-1.6.0-win-x64.zip`.
 - административные права для установки Agent и системных DNS/NRPT операций;
 - .NET 10 SDK требуется только для сборки из исходников.
 
-Installer и portable package self-contained и не требуют отдельной установки .NET Desktop Runtime.
+Установщик и portable-архив уже содержат .NET Desktop Runtime.
 
 ## Установка
 
-Stable release содержит:
+Файлы [стабильной версии](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0)
 
 ```text
 DnsSwitcher-1.6.0-win-x64-setup.exe
@@ -83,7 +72,7 @@ DnsSwitcher-1.6.0-win-x64.zip
 SHA256SUMS.txt
 ```
 
-Перед ручным запуском installer можно сверить SHA-256 с `SHA256SUMS.txt` из того же релиза.
+Перед запуском установщика можно сверить SHA-256 с `SHA256SUMS.txt` из того же релиза.
 
 ## Использование
 
@@ -103,7 +92,7 @@ split-dns <...>
 service <install|reinstall|uninstall|start|stop|status>
 ```
 
-Для повседневной работы можно использовать только UI и Tray; CLI нужен для автоматизации и диагностики.
+Для повседневной работы достаточно главного окна и меню в трее. Командная строка пригодится для диагностики и автоматизации.
 
 ## Конфигурация
 
@@ -123,7 +112,7 @@ data/
   logs/
 ```
 
-При обновлении установленной версии содержимое `data/config/` сохраняется. Portable-пользователям рекомендуется сохранять каталог `data/` при замене файлов приложения.
+При обновлении установленной версии содержимое `data/config/` сохраняется. Если вы используете portable-версию, сохраните каталог `data/` при замене файлов приложения.
 
 ## Архитектура
 
@@ -141,20 +130,17 @@ UI / CLI / Tray
 
 ## Безопасность
 
-- update client не содержит PAT, OAuth token или другого встроенного GitHub secret;
-- installer запускается только после совпадения SHA-256;
-- принимаются только ожидаемые HTTPS GitHub release URLs настроенного репозитория;
-- runtime config, logs и локальные профили исключены из Git.
+- Приложение принимает ссылки на файлы релиза только по HTTPS из заданного репозитория GitHub.
+- Перед запуском установщика DnsSwitcher сверяет его SHA-256 с контрольной суммой из того же релиза.
+- В клиент обновлений не встроены токены GitHub.
 
 ## Приватность
 
-DnsSwitcher не требует облачной учётной записи и хранит конфигурацию локально. Автоматическая проверка обновлений выполняет только запрос к release source и может быть отключена в Settings.
+Профили, настройки и журналы хранятся локально. Облачная учётная запись не нужна. Автоматическую проверку обновлений на GitHub можно отключить в настройках.
 
 ## Обновление
 
-Установленную версию можно обновить поверх предыдущей через Inno Setup installer; профили и настройки сохраняются. В приложении есть ручная проверка и отключаемая автоматическая проверка обновлений.
-
-Встроенная проверка обновлений использует публично читаемый GitHub Releases source без токена: DnsSwitcher получает metadata, выбирает ожидаемый installer asset, скачивает `SHA256SUMS.txt` из того же релиза и проверяет SHA-256 перед запуском installer.
+Проверить наличие новой версии можно вручную в настройках. Установщик обновляет приложение поверх предыдущей версии и сохраняет профили. Если вы пользуетесь portable-версией, перед заменой файлов скопируйте папку `data/` в безопасное место.
 
 ## Сборка
 
