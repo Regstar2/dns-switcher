@@ -6,54 +6,43 @@ Fast DNS profile switching on Windows through the desktop app, system tray, or C
 
 [Русский](README.md) · **English**
 
-[![Version](https://img.shields.io/badge/version-v1.6.0-4C8BF5?style=for-the-badge)](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0)
+[![Version](https://img.shields.io/badge/version-v1.6.0-247E78?style=for-the-badge)](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#requirements)
 [![CI](https://github.com/Regstar2/dns-switcher/actions/workflows/ci.yml/badge.svg)](https://github.com/Regstar2/dns-switcher/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F?style=for-the-badge)](LICENSE.md)
 
 [🌐 Project website](https://regstar2.github.io/projects/dns-switcher/) · [Русская версия](https://regstar2.github.io/projects/dns-switcher/ru/)
 
-[Download](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0) · [Quick start](#quick-start) · [Documentation](#documentation) · [Changelog](CHANGELOG.md)
+[Download](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0) · [Screenshots](#screenshots) · [Quick start](#quick-start) · [Documentation](#documentation) · [Changelog](CHANGELOG.md)
 
 </div>
 
-## About
+![Dark theme with current DNS and the selected Cloudflare profile](docs/assets/screenshots/v1.6.0/main-dark.png)
 
-DnsSwitcher is a Windows x64 application for saving and applying DNS profiles, DNS/site diagnostics, DNS Health Failover, and Split DNS through Windows NRPT. Privileged operations can run through the Windows Agent over Named Pipes.
-
-## Project status
-
-The current stable version is **v1.6.0**.
+Select a profile on the left and compare it with the adapter’s current DNS servers on the right. Selecting a profile leaves your network settings unchanged. Choose **Apply profile** to switch or **Restore Auto DNS** to return to DHCP.
 
 ## Features
 
-- DNS profiles with fast apply and restore-to-automatic DNS;
-- WPF UI, configurable system-tray menu, and CLI;
-- profile create/edit/import/export;
-- DNS, site, and benchmark diagnostics;
-- DNS Health Failover with thresholds, cooldown, and fallback profiles;
-- Split DNS through Windows NRPT;
-- Windows Agent for privileged operations;
-- Russian and English UI with System / Light / Dark themes;
-- dedicated **About** and **Help** sections;
-- manual and opt-out automatic update checks;
-- SHA-256 verification before a downloaded installer can be launched.
+- Create, import and export IPv4 and IPv6 profiles.
+- Switch DNS from the main window, system tray or CLI.
+- Check website availability and compare DNS response times.
+- Configure test domains, failure thresholds and fallback profiles in **DNS Health Failover**.
+- Route queries for specific domains to separate DNS servers using **Split DNS** and Windows NRPT.
 
 ## Screenshots
 
-| Main window | System tray |
-|---|---|
-| ![DnsSwitcher main window](docs/assets/screenshots/main.png) | ![DnsSwitcher system tray](docs/assets/screenshots/tray.png) |
+Version **1.6.0** uses Inter and the Regstar palette. Choose light or dark mode or follow Windows. The screenshots show the Russian interface.
 
-| Settings | Tray settings |
-|---|---|
-| ![DnsSwitcher settings](docs/assets/screenshots/settings.png) | ![System tray settings](docs/assets/screenshots/settings-tray.png) |
+![Main window in light mode](docs/assets/screenshots/v1.6.0/main-light.png)
 
-| DNS Health | Split DNS |
+| Profile editor | Application settings |
 |---|---|
-| ![DNS Health Failover](docs/assets/screenshots/dns-health.png) | ![Split DNS](docs/assets/screenshots/split-dns.png) |
+| ![Cloudflare IPv4 and IPv6 addresses](docs/assets/screenshots/v1.6.0/editor-light.png) | ![Language, theme and startup options](docs/assets/screenshots/v1.6.0/settings-dark.png) |
 
-Additional captures are available in [`docs/assets/screenshots/`](docs/assets/screenshots/).
+| DNS Health Failover | Split DNS |
+|---|---|
+| ![DNS checks and fallback profiles](docs/assets/screenshots/v1.6.0/health-dark.png) | ![Domain rule editor](docs/assets/screenshots/v1.6.0/split-dark.png) |
+
 
 ## Quick start
 
