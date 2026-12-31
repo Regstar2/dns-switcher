@@ -6,6 +6,10 @@ No unreleased user-facing changes.
 
 ## [1.6.0] - 2026-12-31
 
+### Fixed
+
+- Await preference loading during startup so the first launch can finish writing settings.
+
 ### Changed
 
 - Light and dark themes use the Regstar palette with teal primary actions.

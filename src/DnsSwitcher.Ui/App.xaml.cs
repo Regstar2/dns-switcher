@@ -16,7 +16,7 @@ public partial class App : System.Windows.Application
     public static ILogger<App> Logger { get; private set; } = null!;
     public static bool IsDarkThemeActive { get; private set; }
 
-    protected override void OnStartup(StartupEventArgs e)
+    protected override async void OnStartup(StartupEventArgs e)
     {
         try
         {
@@ -24,7 +24,7 @@ public partial class App : System.Windows.Application
             Logger = Host.LoggerFactory.CreateLogger<App>();
 
             RegisterGlobalExceptionHandlers();
-            LoadInitialPreferences();
+            await LoadInitialPreferencesAsync();
             ApplyTheme(currentThemePreference);
             SystemEvents.UserPreferenceChanged += OnUserPreferenceChanged;
             Logger.LogInformation("DnsSwitcher UI starting. Profiles file: {ProfilesFilePath}", Host.Paths.ProfilesFilePath);
@@ -114,14 +114,14 @@ public partial class App : System.Windows.Application
         }
     }
 
-    private void LoadInitialPreferences()
+    private async Task LoadInitialPreferencesAsync()
     {
         try
         {
             var appPreferencesStore = new JsonAppPreferencesStore(
                 Host.Paths,
                 Host.LoggerFactory.CreateLogger<JsonAppPreferencesStore>());
-            var preferences = appPreferencesStore.LoadAsync().GetAwaiter().GetResult();
+            var preferences = await appPreferencesStore.LoadAsync();
             currentThemePreference = preferences.Theme;
         }
         catch (Exception exception)
