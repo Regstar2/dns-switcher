@@ -6,14 +6,14 @@
 
 **Русский** · [English](README_EN.md)
 
-[![Version](https://img.shields.io/badge/version-v1.5.0-4C8BF5?style=for-the-badge)](https://github.com/Regstar2/dns-switcher/releases/tag/v1.5.0)
+[![Version](https://img.shields.io/badge/version-v1.6.0-4C8BF5?style=for-the-badge)](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#требования)
 [![CI](https://github.com/Regstar2/dns-switcher/actions/workflows/ci.yml/badge.svg)](https://github.com/Regstar2/dns-switcher/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F?style=for-the-badge)](LICENSE.md)
 
 [🌐 Страница проекта](https://regstar2.github.io/projects/dns-switcher/ru/) · [English website](https://regstar2.github.io/projects/dns-switcher/)
 
-[Скачать](https://github.com/Regstar2/dns-switcher/releases/tag/v1.5.0) · [Быстрый старт](#быстрый-старт) · [Документация](#документация) · [История изменений](CHANGELOG.md)
+[Скачать](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0) · [Быстрый старт](#быстрый-старт) · [Документация](#документация) · [История изменений](CHANGELOG.md)
 
 </div>
 
@@ -23,7 +23,7 @@ DnsSwitcher — Windows x64-приложение для сохранения и 
 
 ## Статус проекта
 
-Текущая стабильная версия — **v1.5.0**. Основные сценарии UI, Tray, CLI, Agent, DNS Health, Split DNS, installer/portable и обновления прошли финальную Windows-проверку.
+Текущая стабильная версия — **v1.6.0**.
 
 ## Возможности
 
@@ -57,13 +57,13 @@ DnsSwitcher — Windows x64-приложение для сохранения и 
 
 ## Быстрый старт
 
-1. Скачайте `DnsSwitcher-1.5.0-win-x64-setup.exe` из [GitHub Release v1.5.0](https://github.com/Regstar2/dns-switcher/releases/tag/v1.5.0).
+1. Скачайте `DnsSwitcher-1.6.0-win-x64-setup.exe` из [GitHub Release v1.6.0](https://github.com/Regstar2/dns-switcher/releases/tag/v1.6.0).
 2. Установите приложение.
 3. Создайте или импортируйте DNS-профиль.
 4. Выберите сетевой адаптер и примените профиль.
 5. Используйте **Вернуть автоматический DNS**, когда статическая настройка больше не нужна.
 
-Portable-вариант доступен как `DnsSwitcher-1.5.0-win-x64.zip`.
+Portable-вариант доступен как `DnsSwitcher-1.6.0-win-x64.zip`.
 
 ## Требования
 
@@ -78,8 +78,8 @@ Installer и portable package self-contained и не требуют отдель
 Stable release содержит:
 
 ```text
-DnsSwitcher-1.5.0-win-x64-setup.exe
-DnsSwitcher-1.5.0-win-x64.zip
+DnsSwitcher-1.6.0-win-x64-setup.exe
+DnsSwitcher-1.6.0-win-x64.zip
 SHA256SUMS.txt
 ```
 
@@ -167,7 +167,7 @@ dotnet test DnsSwitcher.sln -c Release --no-build
 Installer:
 
 ```powershell
-.\installer\build-installer.ps1 -Version 1.5.0 -Runtime win-x64
+.\installer\build-installer.ps1 -Version 1.6.0 -Runtime win-x64
 ```
 
 SDK закреплён в [`global.json`](global.json).
@@ -182,7 +182,7 @@ SDK закреплён в [`global.json`](global.json).
 
 - [Индекс документации](docs/README.md)
 - [Архитектура](docs/architecture/architecture.md)
-- [Release notes v1.5.0](docs/releases/v1.5.0.md)
+- [Release notes v1.6.0](docs/releases/v1.6.0.md)
 - [DNS Health Failover](DNS_HEALTH_FAILOVER.md)
 - [Split DNS](SPLIT_DNS.md)
 - [Installer](INSTALLER_RELEASE.md)

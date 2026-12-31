@@ -1,4 +1,5 @@
-<Window x:Class="DnsSwitcher.Ui.SplitDnsRulesWindow"
+<Window FontFamily="pack://application:,,,/DnsSwitcher.Ui;component/Fonts/#Inter, Segoe UI" FontSize="14" UseLayoutRounding="True"
+        x:Class="DnsSwitcher.Ui.SplitDnsRulesWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="Split DNS"
@@ -152,7 +153,7 @@
                       Background="{DynamicResource SurfaceMutedBrush}"
                       CornerRadius="9">
                 <TextBlock x:Name="RulesCountTextBlock"
-                           FontSize="11"
+                           FontSize="12"
                            Foreground="{DynamicResource SecondaryTextBrush}" />
               </Border>
             </StackPanel>
@@ -232,7 +233,7 @@
                         <TextBlock Margin="6,0,0,0"
                                    Text="{Binding Rule.ProfileId, StringFormat='({0})'}"
                                    Foreground="{DynamicResource SecondaryTextBrush}"
-                                   FontSize="11"
+                                   FontSize="12"
                                    TextTrimming="CharacterEllipsis" />
                       </StackPanel>
 
@@ -255,7 +256,7 @@
                             </Style>
                           </Border.Style>
                           <TextBlock Text="{Binding EnabledText}"
-                                     FontSize="11">
+                                     FontSize="12">
                             <TextBlock.Style>
                               <Style TargetType="{x:Type TextBlock}">
                                 <Setter Property="Foreground" Value="{DynamicResource SecondaryTextBrush}" />
@@ -272,11 +273,11 @@
                                     Orientation="Horizontal"
                                     VerticalAlignment="Center">
                           <TextBlock Text="{Binding PriorityText}"
-                                     FontSize="11"
+                                     FontSize="12"
                                      Foreground="{DynamicResource SecondaryTextBrush}" />
                           <TextBlock Margin="4,0,0,0"
                                      Text="{Binding Rule.Priority}"
-                                     FontSize="11"
+                                     FontSize="12"
                                      FontWeight="SemiBold" />
                         </StackPanel>
                       </Grid>
@@ -384,7 +385,7 @@
                            MinHeight="34" />
                   <TextBlock x:Name="NamespaceHintTextBlock"
                              Margin="0,5,0,0"
-                             FontSize="11"
+                             FontSize="12"
                              Foreground="{DynamicResource SecondaryTextBrush}"
                              TextWrapping="Wrap" />
                 </StackPanel>
@@ -427,7 +428,7 @@
                            MinHeight="34" />
                   <TextBlock x:Name="PriorityHintTextBlock"
                              Margin="0,5,0,0"
-                             FontSize="11"
+                             FontSize="12"
                              Foreground="{DynamicResource SecondaryTextBrush}" />
                 </StackPanel>
               </Grid>
@@ -471,7 +472,7 @@
                             Margin="0,7,0,0">
                     <TextBlock x:Name="TechnicalDetailsTextBlock"
                                Margin="0,6,0,0"
-                               FontSize="11"
+                               FontSize="12"
                                Foreground="{DynamicResource SecondaryTextBrush}"
                                TextWrapping="Wrap" />
                   </Expander>
@@ -493,7 +494,7 @@
                     CornerRadius="8"
                     Visibility="Collapsed">
               <TextBlock x:Name="PendingApplyTextBlock"
-                         FontSize="11"
+                         FontSize="12"
                          FontWeight="SemiBold" />
             </Border>
             <StackPanel Grid.Column="1" Orientation="Horizontal">
